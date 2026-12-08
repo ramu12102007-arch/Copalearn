@@ -1,0 +1,6 @@
+{
+  "name": "COPA LEARN",
+  "description": "Educational demo application for COPA computer learning featuring Lessons, Practicals, Videos, Quizzes, and Progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
